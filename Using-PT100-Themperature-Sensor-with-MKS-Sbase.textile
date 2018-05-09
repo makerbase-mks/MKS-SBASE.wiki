@@ -9,3 +9,8 @@ edit your config.
 Connect the amplifier Board 5V pin to Sbase Pin 2 on J2 (SPI Pin with 3,3V), The amplifier Board Ground pin to your Sbase Thermocouple - pin for AGRND and the Signal pin to Sbase Pin 1.30 or 1.31 on EXP1.
 
 Enjoy PT100 watching your Temperature!
+
+
+PS: If you are searching for Pin 2 on J2, here's an hint (thanks to Makerbase reply) : 
+
+!https://i.imgur.com/m4XX18M.png!
